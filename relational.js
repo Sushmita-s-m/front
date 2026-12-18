@@ -1,0 +1,7 @@
+console.log(100>1000)
+console.log(10<12)
+console.log(30<=20)
+console.log(5>=2)
+console.log(10==20)
+console.log(10!=20)
+console.log(10===10)
